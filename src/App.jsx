@@ -2,6 +2,7 @@ import { useState } from "react"
 import TitleMirror from "./components/TitleMirror.jsx"
 import SavedNote from "./components/SavedNote.jsx"
 import LiveClock from "./components/LiveClock.jsx"
+import WindowWidth from "./components/WindowWidth.jsx"
 
 function App() {
   const [showClock, setShowClock] = useState(true)
@@ -23,6 +24,7 @@ function App() {
           </button>
           {showClock && <LiveClock />}
         </section>
+        <WindowWidth />
       </div>
     </main>
   )
